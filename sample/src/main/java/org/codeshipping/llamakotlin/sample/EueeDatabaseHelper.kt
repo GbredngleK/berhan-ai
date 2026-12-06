@@ -148,7 +148,7 @@ class EueeDatabaseHelper(context: Context) :
 
     private companion object {
         const val DATABASE_NAME = "euee_exam_bank.db"
-        const val DATABASE_VERSION = 2
+        const val DATABASE_VERSION = 3
         const val TABLE_NAME = "euee_questions"
         const val MAX_RESULTS = 100
 
@@ -220,6 +220,44 @@ class EueeDatabaseHelper(context: Context) :
                 ),
                 "B", "For HA ⇌ H⁺ + A⁻, the equilibrium expression is Ka = [H⁺][A⁻]/[HA].",
                 "acid-base equilibrium, weak acid, Ka, equilibrium"
+            ),
+            SeedQuestion(
+                "Chemistry", "Natural", "Grade 12", "2016 E.C.",
+                "For the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g), what happens when the pressure is increased at constant temperature?",
+                mapOf(
+                    "A" to "The equilibrium shifts left, toward N₂ and H₂.",
+                    "B" to "The equilibrium shifts right, toward NH₃.",
+                    "C" to "The equilibrium position does not change.",
+                    "D" to "The equilibrium shifts equally in both directions."
+                ),
+                "B", "Increasing pressure favors the side with fewer gas molecules: 2 mol NH₃ versus 4 mol of N₂ and H₂, so equilibrium shifts right.",
+                "chemical equilibrium, Le Chatelier's principle, pressure, Haber process"
+            ),
+            SeedQuestion(
+                "Chemistry", "Natural", "Grade 11", "2016 E.C.",
+                "Assuming complete ionization, what is the pH of a 0.01 M HCl solution?",
+                mapOf("A" to "1", "B" to "2", "C" to "7", "D" to "12"),
+                "B", "HCl is a strong acid, so [H⁺] = 0.01 M = 10⁻² M. pH = −log₁₀[H⁺] = 2.",
+                "acids and bases, pH, strong acid, hydrogen ion concentration"
+            ),
+            SeedQuestion(
+                "Biology", "Natural", "Grade 12", "2016 E.C.",
+                "In a dihybrid cross AaBb × AaBb, where both genes assort independently and each dominant allele gives a dominant phenotype, what phenotypic ratio is expected among the offspring?",
+                mapOf(
+                    "A" to "9:3:3:1",
+                    "B" to "3:1",
+                    "C" to "1:2:1",
+                    "D" to "1:1:1:1"
+                ),
+                "A", "A heterozygous dihybrid cross with independent assortment and complete dominance produces the phenotypic ratio 9:3:3:1.",
+                "Mendelian genetics, dihybrid cross, independent assortment, phenotypic ratio"
+            ),
+            SeedQuestion(
+                "Biology", "Natural", "Grade 11", "2016 E.C.",
+                "Using the conventional textbook accounting for aerobic respiration, what is the net ATP yield from the complete oxidation of one glucose molecule?",
+                mapOf("A" to "2 ATP", "B" to "4 ATP", "C" to "36 ATP", "D" to "38 ATP"),
+                "D", "In the classical accounting, net glycolysis yields 2 ATP, the Krebs cycle yields 2 ATP, and oxidative phosphorylation yields 34 ATP: 2 + 2 + 34 = 38 ATP.",
+                "cellular respiration, aerobic respiration, ATP yield, glycolysis, Krebs cycle, oxidative phosphorylation"
             ),
             SeedQuestion(
                 "Economics", "Social", "Grade 11", "2015 E.C.",
